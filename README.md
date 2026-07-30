@@ -20,7 +20,7 @@ Built as a Java lab project during the ITI Open Source Applications Development 
 
 ## Requirements
 
-- Java 21
+- Java 17
 - Maven
 
 ## Run
